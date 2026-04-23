@@ -1,0 +1,6 @@
+run powershell as administrator
+then type script below:
+
+irm https://get.activated.win|iex
+
+press enter
